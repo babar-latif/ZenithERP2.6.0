@@ -1,0 +1,28 @@
+{
+  "app": {
+    "name": "Zenith ERP",
+    "version": "2.6.0",
+    "theme": "default",
+    "language": "en"
+  },
+  "features": {
+    "mobileBlocker": true,
+    "aiCopilot": true,
+    "multiTenancy": true,
+    "offlineMode": false
+  },
+  "cache": {
+    "userData": true,
+    "companyData": true,
+    "maxCacheSize": "50MB"
+  },
+  "session": {
+    "timeout": 3600000,
+    "autoLogout": true,
+    "persistSession": true
+  },
+  "api": {
+    "retryAttempts": 3,
+    "timeout": 30000
+  }
+}

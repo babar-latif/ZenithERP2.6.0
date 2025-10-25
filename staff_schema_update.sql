@@ -1,0 +1,3 @@
+DO $$ BEGIN IF NOT EXISTS (SELECT 1 FROM information_schema.columns WHERE table_name = 'staff' AND column_name = 'work_history') THEN ALTER TABLE public.staff ADD COLUMN work_history JSONB; END IF; END $$;
+DO $$ BEGIN IF NOT EXISTS (SELECT 1 FROM information_schema.columns WHERE table_name = 'staff' AND column_name = 'project_id') THEN ALTER TABLE public.staff ADD COLUMN project_id UUID REFERENCES public.projects(id) ON DELETE SET NULL; END IF; END $$;
+DO $$ BEGIN IF NOT EXISTS (SELECT 1 FROM information_schema.columns WHERE table_name = 'staff' AND column_name = 'skills') THEN ALTER TABLE public.staff ADD COLUMN skills TEXT[]; END IF; END $$;
